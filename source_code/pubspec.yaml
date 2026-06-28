@@ -1,0 +1,64 @@
+name: my_school
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.4 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ---------- UI & Layout ----------
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.13
+  dotted_line: ^3.2.3
+  percent_indicator: ^4.2.3
+  curved_navigation_bar: ^1.0.6
+  flutter_screenutil: ^5.9.3
+  dots_indicator: ^4.0.1
+  pdfx: ^2.7.0
+  path_provider: ^2.1.5
+
+  # ---------- State Management ----------
+  get: ^4.6.6
+
+  # ---------- Network & Storage ----------
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.4
+  file_picker: ^10.3.3
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+
+  # ---------- Utilities ----------
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+  table_calendar: ^3.2.0
+  flutter_html: ^3.0.0
+  html: ^0.15.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  change_app_package_name: ^1.5.0
+
+# ---------- Launcher Icon Configuration ----------
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  remove_alpha_ios: true
+
+# ---------- Flutter Configuration ----------
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
